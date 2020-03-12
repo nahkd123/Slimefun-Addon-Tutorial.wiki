@@ -1,0 +1,1 @@
+ayy henlo here, welcome to the unoffical wiki on how to create your own Slimefun Addon!
