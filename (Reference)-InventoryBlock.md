@@ -1,6 +1,9 @@
 # Overview
 ``InventoryBlock`` is the interface. It allows you to create GUI for your block.
-
+| Methods |
+|---|
+| [``int[] getInputSlots()``](https://github.com/nahkd123/Slimefun-Addon-Tutorial/wiki/(Reference)-InventoryBlock#int-getinputslots) |
+| [``int[] getOutputSlots()``](https://github.com/nahkd123/Slimefun-Addon-Tutorial/wiki/(Reference)-InventoryBlock#int-getoutputslots) |
 ## Methods
 ### ``int[]``: getInputSlots()
 #### Return
