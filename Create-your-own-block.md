@@ -1,0 +1,3 @@
+I mean, it's useless to create this page. The thing is, adding custom block is just like adding custom item. The only difference is that instead of using item material, we'll use block material (for example, instead of using ``Material.STICK``, we'll use ``Material.STONE``).
+
+But, I'm pretty sure you're here because you don't think that ``SlimefunItem`` can be used to create block...
